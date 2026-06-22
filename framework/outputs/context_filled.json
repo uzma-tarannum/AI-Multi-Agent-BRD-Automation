@@ -1,0 +1,28 @@
+{
+  "third_party_integrations": {
+    "What is the API contract for the Managed care organization integration?": "testing",
+    "What is the authentication model for the Managed care organization integration?": "test 2"
+  },
+  "data_architecture": {
+    "What are the key data entities involved in the Enrollment Service and their relationships?": "test 3",
+    "Who owns the different data entities and what are the data sources?": "test7",
+    "What are the data retention policies for the Enrollment Service?": "test 8"
+  },
+  "external_dependencies": {
+    "What are the key external dependencies for the Enrollment Service?": "test 9",
+    "What is the criticality of each dependency and do we have fallback options?": "test 8"
+  },
+  "non_functional_requirements": {
+    "What are the performance requirements for the Enrollment Service?": "test6",
+    "What are the security and compliance requirements for the Enrollment Service?": "test 10",
+    "What are the availability and reliability requirements for the Enrollment Service?": "test 11"
+  },
+  "business_rules": {
+    "What are the key business rules that need to be implemented in the Enrollment Service?": "test 14",
+    "What are the conditions, actions, and exceptions for each business rule?": "test 18"
+  },
+  "segment_boundaries": {
+    "What are the key functional segments or modules within the Enrollment Service?": "test 20",
+    "What is the scope and out-of-scope functionality for each segment?": "test 20"
+  }
+}

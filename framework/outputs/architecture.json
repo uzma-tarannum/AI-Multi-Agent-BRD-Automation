@@ -1,0 +1,100 @@
+{
+  "integration_contracts": [
+    {
+      "system": "Salesforce",
+      "endpoints": [
+        "/api/v1/projects",
+        "/api/v1/opportunities"
+      ],
+      "entities": [
+        "Project",
+        "Opportunity"
+      ],
+      "auth": "OAuth2"
+    }
+  ],
+  "data_model": [
+    {
+      "entity": "Estimation Request",
+      "fields": [
+        "Request ID",
+        "Project Name",
+        "Deadline",
+        "Scope",
+        "Assumptions",
+        "Cost Estimates",
+        "Approval Status",
+        "Version History"
+      ],
+      "relationships": [
+        "One-to-Many with Cost Estimate",
+        "One-to-Many with Assumption"
+      ]
+    },
+    {
+      "entity": "Cost Estimate",
+      "fields": [
+        "Estimate ID",
+        "Estimation Request ID",
+        "Team",
+        "Cost Components",
+        "Fringe Rate",
+        "Overhead Rate",
+        "Contingency Percentage"
+      ],
+      "relationships": [
+        "Many-to-One with Estimation Request"
+      ]
+    },
+    {
+      "entity": "Assumption",
+      "fields": [
+        "Assumption ID",
+        "Estimation Request ID",
+        "Assumption Type",
+        "Assumption Text",
+        "Assumption Owner",
+        "Approval Status"
+      ],
+      "relationships": [
+        "Many-to-One with Estimation Request"
+      ]
+    },
+    {
+      "entity": "User",
+      "fields": [
+        "User ID",
+        "Name",
+        "Email",
+        "Role",
+        "Team"
+      ],
+      "relationships": [
+        "One-to-Many with Estimation Request",
+        "One-to-Many with Cost Estimate",
+        "One-to-Many with Assumption"
+      ]
+    }
+  ],
+  "technical_dependencies": [
+    "React.js",
+    "Node.js",
+    "MongoDB",
+    "Salesforce API",
+    "Email Service",
+    "Notification Service"
+  ],
+  "architectural_notes": [
+    "The system should be designed as a web-based application with a responsive user interface.",
+    "The backend should be built using a Node.js framework like Express.js, with a MongoDB database for storing estimation data.",
+    "The system should integrate with Salesforce to fetch project details and opportunity information.",
+    "The system should provide role-based access control to ensure users can only access and modify data based on their assigned permissions.",
+    "The system should have a robust notification and escalation mechanism to keep stakeholders informed about the status of estimation requests.",
+    "The system should provide version control and audit trail capabilities to track changes to estimation data over time.",
+    "The system should support configurable approval workflows and collaboration features to enable structured review and sign-off processes.",
+    "The system should provide export functionality to generate estimation outputs in a standardized Excel format.",
+    "The system should have the capability to define and manage staffing models, including roles, effort, and associated costs.",
+    "The system should support scenario planning and projections for resource-based cost modeling.",
+    "The system should provide configuration management capabilities to define, organize, and control the adjustable aspects at both project and system level."
+  ]
+}

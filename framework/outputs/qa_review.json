@@ -1,0 +1,16 @@
+{
+  "overall_quality_score": 90,
+  "issues": [
+    {
+      "story_id": "US-03",
+      "issue": "The 'out of scope' section mentions that Technical Architects cannot directly edit the cost estimates submitted by IT teams. This may be too restrictive, as Technical Architects should have the ability to provide feedback and request revisions to the estimates.",
+      "severity": "med"
+    },
+    {
+      "story_id": "US-06",
+      "issue": "The 'out of scope' section mentions that Estimation Approvers cannot directly edit the cost estimates or assumptions. This may be too restrictive, as Estimation Approvers should have the ability to provide feedback and request revisions to the estimates and assumptions.",
+      "severity": "med"
+    }
+  ],
+  "approved": true
+}

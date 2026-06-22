@@ -1,0 +1,394 @@
+{
+  "project_overview": "The purpose of the USS Cost Estimation Model Solution project is to streamline and modernize the current USS cost estimation process used during proposal development at Maximus. The current process is manual, using multiple Excel sheets worked on by several users, leading to inefficiencies, inconsistency in data handling, limited traceability, and lack of version control. This project aims to introduce a centralized, digital solution that would improve Proposal cost estimation accuracy, enable structured collaboration across teams, and reduce turnaround time for proposal cost development.",
+  "business_goals": [
+    "Improve data integrity and auditability",
+    "Support both standard and recurring cost estimate configurations",
+    "Store all estimation requests in a centralized repository",
+    "Allow teams to begin work on individual solution components even if other parts of the request are incomplete or pending further inputs",
+    "Digitize and centralize the cost estimation process",
+    "Establish a consistent, repeatable process for developing cost estimates",
+    "Enable collaborative input, review, and management of cost components with version control and structured approvals",
+    "Allow users to initiate new estimation requests",
+    "Replace the current manual, Excel-based approach with a web-based system",
+    "Streamline the estimate review and approval workflow",
+    "Improve Proposal cost estimation accuracy",
+    "Enhance visibility, control, and data quality to support more reliable and faster bid submissions",
+    "Streamline the cost estimation process",
+    "Enhance user experience and adoption",
+    "Fetch project details from Salesforce",
+    "Support scenario planning and projections for resource-based cost modeling",
+    "Improve the accuracy and reliability of cost estimates",
+    "Allow configuration of default parameters and data fields that will populate across all projects",
+    "Enable better tracking and reporting on estimate performance",
+    "Enable structured collaboration across teams (BD, BSG, Capture, Technical Architects, and IT Cost Owners)",
+    "Reduce turnaround time for proposal cost development",
+    "Allow users to save estimation requests as drafts"
+  ],
+  "stakeholders": [
+    "Business Solutions Group (BSG)",
+    "Technical Architects",
+    "Pricing Analysts and Finance Teams",
+    "Business Development (BD)",
+    "Individuals with a specific role",
+    "Estimation Approver (Operational Leadership)",
+    "Operational Leadership",
+    "Admin",
+    "IT Cost Estimation Teams",
+    "Proposal Analysts (PA)",
+    "Business Development (BD) team",
+    "IT Cost Owners",
+    "Business users",
+    "Capture",
+    "USS Pursuit Team (Capture, BSG, BD)",
+    "IT Teams (e.g., Digital, Network Delivery, Data Governance)",
+    "Capture team",
+    "Pricing Analysts"
+  ],
+  "functional_capabilities": [
+    {
+      "capability": "Centralized Web-Based Estimation Platform",
+      "description": "For capturing Project Information details (CDIF) and cost components from various teams - Fetch details from current Salesforce, Cost Estimation team wise progress view, display of recently viewed projects.",
+      "priority": "High"
+    },
+    {
+      "capability": "User Management Module",
+      "description": "To manage teams and their user's roles and permissions.",
+      "priority": "High"
+    },
+    {
+      "capability": "Advance Version Control and Audit Trail",
+      "description": "For tracking changes and maintaining historical estimates.",
+      "priority": "High"
+    },
+    {
+      "capability": "Create New Version from Old Version",
+      "description": "With option to either pull in only CDIF details with blank Cost Estimates.",
+      "priority": "High"
+    },
+    {
+      "capability": "Collaboration Features",
+      "description": "e.g., review workflows, approval checkpoints",
+      "priority": "High"
+    },
+    {
+      "capability": "Multi-Level Revision and Approval Flow",
+      "description": "",
+      "priority": "High"
+    },
+    {
+      "capability": "Export Functionality",
+      "description": "To generate estimate outputs in standardized Excel format (at any point of time).",
+      "priority": "High"
+    },
+    {
+      "capability": "Staffing Volume Modelling (Staff Breakdown Redesign)",
+      "description": "",
+      "priority": "High"
+    },
+    {
+      "capability": "New Estimate Creation & Enter CDIF",
+      "description": "The system must allow individuals with a specific role to initiate a new estimation request (e.g., RFP) by entering required information including project scope, deadlines, and assumptions.",
+      "priority": "High"
+    },
+    {
+      "capability": "Collaboration Features",
+      "description": "The system must provide collaboration features such as review workflows and approval checkpoints.",
+      "priority": "High"
+    },
+    {
+      "capability": "Multi-Level Revision and Approval flow",
+      "description": "The system must support multi-level revision and approval flow for cost estimates.",
+      "priority": "High"
+    },
+    {
+      "capability": "Export Functionality",
+      "description": "The system must provide export functionality to generate estimate outputs in standardized Excel format at any point in time.",
+      "priority": "High"
+    },
+    {
+      "capability": "Staffing Volume Modelling",
+      "description": "The system must provide the capability to model staffing volumes and cost projections by month for detailed planning.",
+      "priority": "High"
+    },
+    {
+      "capability": "Notifications",
+      "description": "The system must provide real-time notification via email.",
+      "priority": "High"
+    },
+    {
+      "capability": "Configuration Management",
+      "description": "The system must provide configuration management capabilities to define, organize, and control the adjustable aspects at both project and system level.",
+      "priority": "High"
+    },
+    {
+      "capability": "Calculation and Summarization",
+      "description": "The system must provide the capability to capture fringe and overhead rates by team, as well as contingency percentages by team and project phase (implementation vs ongoing maintenance).",
+      "priority": "High"
+    },
+    {
+      "capability": "Standardized cost input forms",
+      "description": "The system must require teams to enter their estimates into the tool using a standard format.",
+      "priority": "High"
+    },
+    {
+      "capability": "New Estimate Creation & Enter CDIF",
+      "description": "The system must allow individuals with a specific role to initiate a new estimation request (e.g., RFP) by entering required information including project scope, deadlines, and assumptions. Users must be able to enter all the relevant Capture Data Input forms.",
+      "priority": "High"
+    },
+    {
+      "capability": "CDIF - Assumptions",
+      "description": "User must be able to enter Assumptions for each Input form section wise (eg: General Info, Facilities, etc). User must be able to see the list of all the CDIF assumptions in a screen for validation and approval.",
+      "priority": "High"
+    },
+    {
+      "capability": "Version Management",
+      "description": "The system must support version control of estimation requests with ability to track changes over time. The system shall maintain full version history for estimation requests and cost submissions, including timestamps, author, and change summaries. User must be able to create a new version from old version of the CDIF and/or project.",
+      "priority": "High"
+    },
+    {
+      "capability": "Dashboard & Project Detail view",
+      "description": "The system must provide users with valid roles with access to a high-level dashboard summarizing the status of estimation requests. Users shall be able to filter and search estimates by project name, date, team, status, and other parameters. The system must allow administrative or authorized users to designate an Opportunity Owner or Ops Lead for each estimation request. Capture, BSG, Ops, Technical Architects & Pricing Analysts must be able to view all cost estimates, supporting assumptions, components, and IT inputs for across the estimation lifecycle.",
+      "priority": "High"
+    },
+    {
+      "capability": "IT Cost Input forms",
+      "description": "IT teams shall only access assigned estimation components and related forms. IT and other teams shall submit cost estimates via customized forms with automated calculations, field validations, and pre-filled values. The system shall allow progress saving, enabling partial form completion. Internal review capability must be provided within all input teams before submission. Technical Architects/Pricing Analysts must have the ability to request revisions on cost components without directly editing them.",
+      "priority": "High"
+    },
+    {
+      "capability": "IT Cost Estimation Team - Assumptions",
+      "description": "Technical Architects, Capture team & Pricing Analyst members shall be able to input, modify, and categorize project-specific assumptions within the new/existing request. The system must provide a dedicated interface or section for capturing and categorizing assumptions and factual inputs, separately from cost data. The system must allow Pricing Analysts to flag assumptions or estimates for clarification or update, triggering alerts to responsible team members. The system must allow team members to collaborate and comment on assumptions as they evolve. The system shall allow users with the Operational Leadership role to review and approve individual or grouped solution assumptions submitted as part of an estimation request, prior to estimate finalization. User must be able to extract and view all assumptions by assumption type in one view per version. The system shall support commenting, annotations, and revision feedback between Capture, Technical Architects/Pricing Analysts and IT teams.",
+      "priority": "High"
+    },
+    {
+      "capability": "Notifications",
+      "description": "Notifications must be triggered for key events (submission, feedback, deadline, approval), with configurable channels (email/in-app).",
+      "priority": "Medium"
+    },
+    {
+      "capability": "Export",
+      "description": "Finalized estimates must be exportable in Excel format, including assumptions and metadata.",
+      "priority": "Medium"
+    },
+    {
+      "capability": "Reports",
+      "description": "Users shall be able to filter and search estimates by project name, date, team, status, and other parameters. Filtered results shall be shown in a structured, tabular format.",
+      "priority": "Medium"
+    },
+    {
+      "capability": "Revision & Approvals",
+      "description": "The system shall support configurable approval and revision workflows across multiple levels. Requests pending approval for longer than a threshold must trigger automatic escalation notifications. All user actions shall be logged in an audit trail with timestamps, user ID, and action type. The system must support the movement of estimation requests through stages in draft form before final approvals are complete. Teams must be able to begin work on individual solution components even if other parts of the request are incomplete or pending further inputs. The system must allow saving partial drafts of estimates and assumptions, with clear visual indicators.",
+      "priority": "High"
+    },
+    {
+      "capability": "Partial drafting of estimates and assumptions",
+      "description": "The system must allow saving partial drafts of estimates and assumptions, with clear visual indicators of completeness and readiness for approval.",
+      "priority": "High"
+    },
+    {
+      "capability": "Status tracking",
+      "description": "Status tracking must reflect draft, in-review, and final states separately to aid transparency and avoid premature gating.",
+      "priority": "High"
+    },
+    {
+      "capability": "Staffing model definition",
+      "description": "Business users shall be able to define staffing models, including roles, effort, and associated costs.",
+      "priority": "High"
+    },
+    {
+      "capability": "Scenario planning",
+      "description": "The system shall support scenario planning and projections for resource-based cost modeling.",
+      "priority": "High"
+    },
+    {
+      "capability": "Cost estimate configurations",
+      "description": "The system shall support both standard and recurring cost estimate configurations.",
+      "priority": "High"
+    },
+    {
+      "capability": "Team and user management",
+      "description": "Admin must be able to create teams and add respective team members with specific roles and responsibilities.",
+      "priority": "High"
+    },
+    {
+      "capability": "Parameter editing",
+      "description": "Pricing Analyst must be able to edit default parameters, and parameters should be editable at the project level.",
+      "priority": "High"
+    },
+    {
+      "capability": "Parameter visibility",
+      "description": "Parameters (Few sections) should be made visible to IT Cost Estimation Teams.",
+      "priority": "High"
+    },
+    {
+      "capability": "Data field configuration",
+      "description": "System must allow configuration of data fields (e.g., Organization, Solution components, etc.) that will populate across all projects as default, and at the project level.",
+      "priority": "High"
+    },
+    {
+      "capability": "Estimation data input and retrieval",
+      "description": "The system must allow users to input or retrieve estimation data within 3 clicks from the landing page.",
+      "priority": "High"
+    },
+    {
+      "capability": "Estimation data versioning and audit logging",
+      "description": "All data changes (submissions, edits, approvals) must be logged with user ID, timestamp, and action type.",
+      "priority": "High"
+    },
+    {
+      "capability": "Estimation data export",
+      "description": "Final estimates must be exportable to Excel (xlsx) format with preserved formulas and metadata.",
+      "priority": "High"
+    },
+    {
+      "capability": "System configuration without code changes",
+      "description": "The system must allow configuration of forms, dropdowns, and workflow rules without requiring code changes.",
+      "priority": "Medium"
+    },
+    {
+      "capability": "Assumption management",
+      "description": "Ability to define, structure, and link assumptions to estimate components",
+      "priority": "High"
+    },
+    {
+      "capability": "Version control",
+      "description": "Ability to save, track, and roll back previous iterations of estimates",
+      "priority": "High"
+    },
+    {
+      "capability": "Approval workflow",
+      "description": "Defined process for validating and signing off on estimates",
+      "priority": "High"
+    },
+    {
+      "capability": "Notification and escalation",
+      "description": "Triggers for notifying stakeholders about estimate status and delays",
+      "priority": "High"
+    },
+    {
+      "capability": "Reporting and analytics",
+      "description": "KPIs and reports on estimate performance (e.g., cycle time, accuracy)",
+      "priority": "High"
+    },
+    {
+      "capability": "Training and change management",
+      "description": "Strategy for transitioning users from manual Excel process",
+      "priority": "High"
+    },
+    {
+      "capability": "Exception handling",
+      "description": "Rules for revising, resubmitting, and reworking estimates",
+      "priority": "High"
+    }
+  ],
+  "mentioned_integrations": [
+    "Excel export templates",
+    "Salesforce",
+    "Integration with external financial or ERP systems",
+    "Automated cost forecasting using machine learning or predictive modeling",
+    "Automated CDIF creation based on RFP/RTM",
+    "Real-time cost validation against contract databases or vendor catalogs"
+  ],
+  "mentioned_data_entities": [
+    "Fringe and overhead rates by team",
+    "Deadlines",
+    "Organization",
+    "Project Information details (CDIF)",
+    "Project scope",
+    "Cost Estimates",
+    "Assumptions",
+    "Estimation requests",
+    "Cost estimates",
+    "IT inputs",
+    "Estimates",
+    "Solution components",
+    "Audit logs",
+    "Estimation versions",
+    "Contingency percentages by team and project phase"
+  ],
+  "explicit_constraints": [
+    "Budget and resource allocation limits",
+    "All assumptions, data, and inputs are accurate and provided on time by respective teams.",
+    "Notifications must be generated for key lifecycle events (submissions, approvals, feedback, overdue tasks)",
+    "Unauthorized to share, copy or distribute the document",
+    "Fields not signed off must be clearly marked as 'Pending Validation' and tracked for follow-up",
+    "Excel will remain the final output format for estimates consumed by pricing and finance teams.",
+    "Estimates sent for revision must return to the previous step in the workflow with comments required",
+    "Exported files must follow the standardized Excel template format",
+    "Only assigned IT team members may access and edit their designated cost components",
+    "The system will not integrate with third-party applications or external systems.",
+    "Assumptions and factual inputs must follow a structured format mapped to the CIDF-defined data points",
+    "Proposal cycle timelines impact stakeholder availability for UAT",
+    "Parallel manual estimation process requirement",
+    "All system actions must be recorded in an immutable audit trail with full traceability",
+    "Duplicate estimation request IDs must be prevented within the system",
+    "All sign-offs must be audit-logged, including user, timestamp, and optional comments",
+    "Old versions of requests and estimates shall remain read-only for traceability",
+    "Rigid approval protocols",
+    "Draft estimates must be visually labeled as such and should not be treated as final until formally submitted and approved",
+    "Predefined roles and responsibilities",
+    "Users with appropriate roles must be able to sign off on individual fields or assumption groups",
+    "Only authorized users may initiate and submit new estimation requests",
+    "Final decisions around what constitutes a 'version' (e.g., save vs. submit) for version control",
+    "Each field must allow input of a verification source, such as a document link, SME name, or system reference",
+    "Assumptions categorization and formatting must be defined before assumptions can be linked to estimate components",
+    "Change adoption risk",
+    "Escalation must occur if approvals remain pending beyond the configured SLA (e.g., 5 business days)",
+    "Users can configure notification preferences for email, in-app, or both",
+    "Pricing Analysts should be allowed to make minor edits (e.g., quantity adjustments) to submitted estimates and create alternate versions for quick turnaround or scenario analysis, without needing to route back to the original IT submitter for every change",
+    "Form submissions must pass validations (e.g., mandatory fields, logic checks) before acceptance",
+    "Feedback and comments must be traceable by user, timestamp, and context",
+    "All roles should have appropriate visibility to draft vs. final status of each component to avoid misinterpretation of incomplete data",
+    "Compliance with existing estimation governance",
+    "Change management planning must precede rollout to mitigate resistance to the new system",
+    "The system will allow for iterative pricing (not all components have to be complete), however, minimum inputs will be defined.",
+    "Unauthorized to share, copy or distribute the BRD document",
+    "Timeline tied to proposal cycles",
+    "Only individuals with appropriate role can finalize and export estimates",
+    "Pricing Analyst feedback does not block progress but should be recorded in the historical version and tracked in the comments log",
+    "Assumptions must be linked to relevant cost elements and request records",
+    "Estimates must be internally reviewed by IT team leaders before submission to Technical Architects",
+    "User familiarity with Excel",
+    "Limited SME availability due to proposal workloads",
+    "Each version must include a unique identifier, timestamp, author, and summary",
+    "Finalization of business events (e.g., submission, review, approval) for notification triggers",
+    "Excel export templates must align with final report and pricing analysis format expectations"
+  ],
+  "ambiguities": [
+    "Business expectations for compliance, audit trail reporting, and retention policies are not yet finalized",
+    "The specific details of the 'Pricing Analysts' role is not defined",
+    "The BRD does not mention any specific user roles or access control requirements beyond the need for role-based access control (RBAC).",
+    "The BRD does not specify the exact SLA for escalation if approvals remain pending, only that it will be 'e.g., 5 business days'.",
+    "What are the specific configuration management capabilities to define, organize, and control the adjustable aspects at both project and system level?",
+    "The specific requirements for the 'Multi-Level Revision and Approval Flow' are not provided.",
+    "The specific details of the 'Operational Leadership' role are not defined",
+    "Strategy for how business users will be trained, supported, and transitioned from the manual Excel process is not yet defined",
+    "The specific details of the 'Opportunity Owner' and 'Ops Lead' roles are not defined",
+    "The BRD does not provide details on the specific approval hierarchy or business rules that the system needs to enforce.",
+    "The details of the 'review workflows' and 'approval checkpoints' for the Collaboration Features are not specified.",
+    "KPIs and reports that the business wants from the estimation model (e.g., estimate cycle time, estimate accuracy) still need stakeholder input",
+    "The details of the 'Cost Input Data Form (CIDF)' are not provided",
+    "The BRD does not specify the exact number of concurrent users the system must support, only that it must support up to 50-60 concurrent users without performance degradation.",
+    "The BRD does not mention any specific integrations that the system needs to support.",
+    "What are the specific roles that can initiate a new estimation request?",
+    "The specific role that can initiate new estimation requests is not defined",
+    "The BRD does not provide details on the specific data entities that the system will need to manage, beyond estimation requests, versions, and audit logs.",
+    "Notification triggers and escalation matrix are not yet defined",
+    "The details of the 'Capture Data Input Form (CDIF)' are not provided",
+    "The scope of 'Staffing Volume Modelling (Staff Breakdown Redesign)' is not clearly defined.",
+    "The specific details of the 'Capture team', 'Technical Architects', and 'Pricing Analyst' members are not defined",
+    "What are the minimum inputs required for iterative pricing?",
+    "What are the specific collaboration features (e.g., review workflows, approval checkpoints)?",
+    "What is the specific standard format for teams to enter their estimates?",
+    "What are the specific calculation and summarization capabilities, including the application of fringe, overhead, and contingency?",
+    "The specific details of the 'Capture', 'BSG', 'Ops', 'Technical Architects', and 'Pricing Analysts' roles are not defined",
+    "The specific details of the 'IT teams' are not defined",
+    "The BRD does not define the specific roles and permissions that will be available in the system, only that 'users with appropriate roles' will be able to perform certain actions.",
+    "The BRD does not provide details on the specific data points that must be mapped to the CIDF-defined format for assumptions and factual inputs.",
+    "The BRD does not specify the exact version control logic for the estimation data (e.g., what constitutes a new version).",
+    "Rules for what happens when estimates are sent for revision, delayed, or need rework (e.g., who edits, who resubmits) are pending confirmation",
+    "Standards for structuring, tagging, and reusing assumptions across multiple projects still need to be defined",
+    "The specific details of the 'Operational Leadership' role is not defined",
+    "The BRD does not provide details on the standardized Excel template format that exported files must follow."
+  ]
+}

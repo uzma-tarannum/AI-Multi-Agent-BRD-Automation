@@ -1,0 +1,365 @@
+{
+  "epics": [
+    {
+      "epic_id": "EP-01",
+      "segment": "Centralized Web-Based Estimation Platform",
+      "title": "Provide a centralized, web-based platform for capturing project information and cost components",
+      "user_stories": [
+        {
+          "story_id": "US-01",
+          "title": "As a Proposal Analyst, I want to initiate a new estimation request by entering project details, so that I can start the cost estimation process",
+          "as_a": "Proposal Analyst",
+          "i_want": "to initiate a new estimation request by entering project details",
+          "so_that": "I can start the cost estimation process",
+          "acceptance_criteria": [
+            "Given a user with the 'Proposal Analyst' role, when they access the 'New Estimation Request' page, then they should be able to enter project scope, deadlines, and assumptions",
+            "Given a new estimation request, when the user submits the request, then the system should create a new record in the 'Estimation Request' entity",
+            "Given a new estimation request, when the user submits the request, then the system should notify the relevant teams (e.g., BSG, Technical Architects, Pricing Analysts) about the new request"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability to create a new estimation request",
+            "Ability to enter project scope, deadlines, and assumptions",
+            "Notification to relevant teams about new estimation requests"
+          ],
+          "out_of_scope": [
+            "Ability to edit or update existing estimation requests",
+            "Ability to view or access estimation requests created by other users"
+          ],
+          "story_points": 5,
+          "priority": "High"
+        },
+        {
+          "story_id": "US-02",
+          "title": "As a Pricing Analyst, I want to view a dashboard of all estimation requests, so that I can monitor the status and progress of cost estimation activities",
+          "as_a": "Pricing Analyst",
+          "i_want": "to view a dashboard of all estimation requests",
+          "so_that": "I can monitor the status and progress of cost estimation activities",
+          "acceptance_criteria": [
+            "Given a user with the 'Pricing Analyst' role, when they access the 'Estimation Dashboard', then they should be able to see a summary of all estimation requests, including project name, status, team, and deadline",
+            "Given the 'Estimation Dashboard', when the user filters or searches the requests, then the system should display the relevant results in a structured, tabular format",
+            "Given the 'Estimation Dashboard', when the user clicks on a specific estimation request, then the system should navigate to the detailed view of that request"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability to view a dashboard of all estimation requests",
+            "Ability to filter and search estimation requests by project name, status, team, and deadline",
+            "Ability to navigate to the detailed view of a specific estimation request"
+          ],
+          "out_of_scope": [
+            "Ability to edit or update estimation requests from the dashboard view",
+            "Ability to create new estimation requests from the dashboard view"
+          ],
+          "story_points": 8,
+          "priority": "High"
+        },
+        {
+          "story_id": "US-03",
+          "title": "As a Technical Architect, I want to view and provide feedback on the cost estimates submitted by IT teams, so that I can ensure the accuracy and completeness of the estimates",
+          "as_a": "Technical Architect",
+          "i_want": "to view and provide feedback on the cost estimates submitted by IT teams",
+          "so_that": "I can ensure the accuracy and completeness of the estimates",
+          "acceptance_criteria": [
+            "Given a user with the 'Technical Architect' role, when they access the 'Estimation Request' details, then they should be able to view the cost estimates submitted by IT teams",
+            "Given the 'Estimation Request' details, when the Technical Architect provides feedback on the cost estimates, then the system should record the feedback and notify the responsible IT team members",
+            "Given the 'Estimation Request' details, when the Technical Architect requests revisions to the cost estimates, then the system should flag the estimates for rework and notify the responsible IT team members"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "Cost Estimate",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability to view cost estimates submitted by IT teams",
+            "Ability to provide feedback on the cost estimates",
+            "Ability to request revisions to the cost estimates"
+          ],
+          "out_of_scope": [
+            "Ability to directly edit the cost estimates submitted by IT teams",
+            "Ability to approve or reject the cost estimates"
+          ],
+          "story_points": 8,
+          "priority": "High"
+        },
+        {
+          "story_id": "US-04",
+          "title": "As a Pricing Analyst, I want to export the finalized cost estimates in a standardized Excel format, so that I can use them for further analysis and reporting",
+          "as_a": "Pricing Analyst",
+          "i_want": "to export the finalized cost estimates in a standardized Excel format",
+          "so_that": "I can use them for further analysis and reporting",
+          "acceptance_criteria": [
+            "Given a user with the 'Pricing Analyst' role, when they access the 'Estimation Request' details and the cost estimates are in a finalized state, then they should be able to export the estimates in a standardized Excel format",
+            "Given the exported Excel file, when the Pricing Analyst opens it, then the file should preserve the original formatting, formulas, and metadata of the cost estimates"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "Cost Estimate",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability to export finalized cost estimates in a standardized Excel format",
+            "Preservation of original formatting, formulas, and metadata in the exported Excel file"
+          ],
+          "out_of_scope": [
+            "Ability to export draft or in-progress cost estimates",
+            "Ability to modify the exported Excel file within the system"
+          ],
+          "story_points": 5,
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "epic_id": "EP-02",
+      "segment": "Collaboration and Approval Workflow",
+      "title": "Provide collaboration features and a multi-level approval workflow for cost estimation",
+      "user_stories": [
+        {
+          "story_id": "US-05",
+          "title": "As a Capture team member, I want to collaborate with Technical Architects and Pricing Analysts on the cost estimates, so that we can ensure the accuracy and completeness of the estimates",
+          "as_a": "Capture team member",
+          "i_want": "to collaborate with Technical Architects and Pricing Analysts on the cost estimates",
+          "so_that": "we can ensure the accuracy and completeness of the estimates",
+          "acceptance_criteria": [
+            "Given an 'Estimation Request', when the Capture team member submits cost estimates, then the system should notify the Technical Architects and Pricing Analysts about the new submission",
+            "Given the 'Estimation Request' details, when the Technical Architects or Pricing Analysts provide feedback or request revisions, then the system should record the feedback and notify the Capture team member",
+            "Given the 'Estimation Request' details, when the Capture team member, Technical Architects, and Pricing Analysts collaborate on the cost estimates, then the system should maintain a clear audit trail of all comments, annotations, and revisions"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "Cost Estimate",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability for Capture team members to submit cost estimates",
+            "Ability for Technical Architects and Pricing Analysts to provide feedback and request revisions on the cost estimates",
+            "Maintenance of a clear audit trail for all collaboration activities"
+          ],
+          "out_of_scope": [
+            "Ability for Capture team members to directly edit cost estimates submitted by IT teams",
+            "Ability for Technical Architects and Pricing Analysts to directly edit cost estimates"
+          ],
+          "story_points": 8,
+          "priority": "High"
+        },
+        {
+          "story_id": "US-06",
+          "title": "As an Estimation Approver, I want to review and approve the finalized cost estimates, so that I can ensure the estimates are accurate and aligned with the project requirements",
+          "as_a": "Estimation Approver",
+          "i_want": "to review and approve the finalized cost estimates",
+          "so_that": "I can ensure the estimates are accurate and aligned with the project requirements",
+          "acceptance_criteria": [
+            "Given an 'Estimation Request' in a finalized state, when the Estimation Approver reviews the cost estimates and supporting assumptions, then they should be able to approve or reject the estimates",
+            "Given an approved 'Estimation Request', when the system generates the final cost estimate output, then the output should be marked as 'Approved'",
+            "Given a rejected 'Estimation Request', when the system notifies the responsible teams, then the teams should be able to revise the estimates and resubmit them for approval"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "Cost Estimate",
+            "Assumption",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability for Estimation Approvers to review and approve/reject finalized cost estimates",
+            "Ability to generate a final approved cost estimate output",
+            "Ability for teams to revise and resubmit rejected estimates"
+          ],
+          "out_of_scope": [
+            "Ability for Estimation Approvers to directly edit the cost estimates or assumptions",
+            "Ability to bypass the approval workflow for certain estimation requests"
+          ],
+          "story_points": 8,
+          "priority": "High"
+        },
+        {
+          "story_id": "US-07",
+          "title": "As an IT Cost Estimation Team member, I want to submit my cost estimates through a standardized form, so that I can ensure the estimates are consistent and complete",
+          "as_a": "IT Cost Estimation Team member",
+          "i_want": "to submit my cost estimates through a standardized form",
+          "so_that": "I can ensure the estimates are consistent and complete",
+          "acceptance_criteria": [
+            "Given a user with the 'IT Cost Estimation Team' role, when they access the 'Cost Estimate' form, then they should be able to enter all the required cost components, including fringe rates, overhead rates, and contingency percentages",
+            "Given the 'Cost Estimate' form, when the user submits the estimates, then the system should validate the inputs and provide feedback on any missing or invalid data",
+            "Given the 'Cost Estimate' form, when the user saves a partial draft, then the system should preserve the partially completed data and allow the user to resume work later"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "Cost Estimate",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability for IT Cost Estimation Team members to submit cost estimates through a standardized form",
+            "Validation of cost estimate inputs to ensure consistency and completeness",
+            "Ability to save partial drafts of cost estimates and resume work later"
+          ],
+          "out_of_scope": [
+            "Ability for IT Cost Estimation Team members to directly edit cost estimates submitted by other teams",
+            "Ability to approve or reject cost estimates submitted by IT teams"
+          ],
+          "story_points": 8,
+          "priority": "High"
+        },
+        {
+          "story_id": "US-08",
+          "title": "As an Operational Leadership user, I want to review and approve the project assumptions, so that I can ensure the cost estimates are based on accurate and validated information",
+          "as_a": "Operational Leadership user",
+          "i_want": "to review and approve the project assumptions",
+          "so_that": "I can ensure the cost estimates are based on accurate and validated information",
+          "acceptance_criteria": [
+            "Given an 'Estimation Request', when the Capture team, Technical Architects, and Pricing Analysts submit project assumptions, then the system should notify the Operational Leadership users about the new assumptions",
+            "Given the 'Estimation Request' details, when the Operational Leadership users review the assumptions, then they should be able to approve or reject the assumptions",
+            "Given approved assumptions, when the cost estimates are finalized, then the system should indicate that the estimates are based on validated assumptions"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "Assumption",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability for Operational Leadership users to review and approve/reject project assumptions",
+            "Ability to link approved assumptions to the finalized cost estimates"
+          ],
+          "out_of_scope": [
+            "Ability for Operational Leadership users to directly edit the project assumptions",
+            "Ability to bypass the assumption approval workflow for certain estimation requests"
+          ],
+          "story_points": 8,
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "epic_id": "EP-03",
+      "segment": "Version Control and Audit Trail",
+      "title": "Provide version control and audit trail capabilities for cost estimation data",
+      "user_stories": [
+        {
+          "story_id": "US-09",
+          "title": "As a Pricing Analyst, I want to create a new version of an existing estimation request, so that I can quickly generate an updated cost estimate based on the previous version",
+          "as_a": "Pricing Analyst",
+          "i_want": "to create a new version of an existing estimation request",
+          "so_that": "I can quickly generate an updated cost estimate based on the previous version",
+          "acceptance_criteria": [
+            "Given an 'Estimation Request', when the Pricing Analyst creates a new version, then the system should create a copy of the request with a unique version identifier",
+            "Given the new version of the 'Estimation Request', when the Pricing Analyst updates the cost estimates, then the system should preserve the previous version's data and metadata for traceability",
+            "Given the new version of the 'Estimation Request', when the Pricing Analyst submits the updated estimates, then the system should notify the relevant teams about the new version"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "Cost Estimate",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability for Pricing Analysts to create a new version of an existing estimation request",
+            "Preservation of previous version data and metadata",
+            "Notification to relevant teams about new versions of estimation requests"
+          ],
+          "out_of_scope": [
+            "Ability for Pricing Analysts to directly edit cost estimates submitted by IT teams",
+            "Ability to bypass the approval workflow for new versions of estimation requests"
+          ],
+          "story_points": 8,
+          "priority": "High"
+        },
+        {
+          "story_id": "US-10",
+          "title": "As an Admin user, I want to maintain a complete audit trail of all actions performed on the cost estimation data, so that I can ensure data integrity and traceability",
+          "as_a": "Admin user",
+          "i_want": "to maintain a complete audit trail of all actions performed on the cost estimation data",
+          "so_that": "I can ensure data integrity and traceability",
+          "acceptance_criteria": [
+            "Given any action performed on the 'Estimation Request', 'Cost Estimate', or 'Assumption' entities, when the system records the action, then it should capture the user ID, timestamp, and a summary of the action",
+            "Given the audit trail, when an authorized user accesses the historical records, then they should be able to view the complete sequence of actions performed on the cost estimation data",
+            "Given the audit trail, when the system detects any unauthorized or suspicious activities, then it should trigger an alert to the appropriate users"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "Cost Estimate",
+            "Assumption",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability to maintain a complete audit trail of all actions performed on cost estimation data",
+            "Ability to view the historical sequence of actions performed on the data",
+            "Ability to detect and alert on unauthorized or suspicious activities"
+          ],
+          "out_of_scope": [
+            "Ability to directly edit or modify the audit trail records",
+            "Ability to restore or revert the cost estimation data to a previous state"
+          ],
+          "story_points": 8,
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "epic_id": "EP-04",
+      "segment": "Configuration Management",
+      "title": "Provide configuration management capabilities for the cost estimation system",
+      "user_stories": [
+        {
+          "story_id": "US-11",
+          "title": "As a Pricing Analyst, I want to configure default parameters and data fields that will populate across all projects, so that I can ensure consistency and reduce manual effort",
+          "as_a": "Pricing Analyst",
+          "i_want": "to configure default parameters and data fields that will populate across all projects",
+          "so_that": "I can ensure consistency and reduce manual effort",
+          "acceptance_criteria": [
+            "Given the 'System Configuration' interface, when the Pricing Analyst defines default parameters (e.g., fringe rates, overhead rates, contingency percentages), then the system should apply those defaults to new estimation requests",
+            "Given the 'System Configuration' interface, when the Pricing Analyst defines default data fields (e.g., organization, solution components), then the system should pre-populate those fields in new estimation requests",
+            "Given an 'Estimation Request', when the user accesses the form, then they should see the configured default parameters and data fields already populated"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "Cost Estimate",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability for Pricing Analysts to configure default parameters and data fields",
+            "Automatic population of default values in new estimation requests"
+          ],
+          "out_of_scope": [
+            "Ability for Pricing Analysts to directly edit cost estimates submitted by IT teams",
+            "Ability to bypass the approval workflow for changes to default parameters and data fields"
+          ],
+          "story_points": 8,
+          "priority": "High"
+        },
+        {
+          "story_id": "US-12",
+          "title": "As an Admin user, I want to manage teams and user roles, so that I can control access and permissions to the cost estimation system",
+          "as_a": "Admin user",
+          "i_want": "to manage teams and user roles",
+          "so_that": "I can control access and permissions to the cost estimation system",
+          "acceptance_criteria": [
+            "Given the 'User Management' interface, when the Admin user creates a new team, then they should be able to assign specific roles and permissions to the team members",
+            "Given the 'User Management' interface, when the Admin user updates the roles and permissions of a user, then the system should apply the changes to the user's access to the cost estimation data and functionality",
+            "Given the 'Estimation Request' details, when a user attempts to perform an action that is not authorized by their assigned role, then the system should prevent the user from completing the action and provide an appropriate error message"
+          ],
+          "dependencies": [
+            "Estimation Request",
+            "Cost Estimate",
+            "Assumption",
+            "User Management"
+          ],
+          "in_scope": [
+            "Ability for Admins to create and manage teams",
+            "Ability to assign roles and permissions to team members",
+            "Enforcement of role-based access control to the cost estimation system"
+          ],
+          "out_of_scope": [
+            "Ability for Admins to directly edit or modify the cost estimation data",
+            "Ability to bypass the approval workflow for changes to user roles and permissions"
+          ],
+          "story_points": 8,
+          "priority": "High"
+        }
+      ]
+    }
+  ]
+}

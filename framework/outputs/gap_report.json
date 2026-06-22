@@ -1,0 +1,94 @@
+{
+  "gaps": [
+    {
+      "category": "third_party_integrations",
+      "status": "missing",
+      "missing_fields": [
+        "api_contract",
+        "auth_model",
+        "data_entities",
+        "rate_limits",
+        "error_handling"
+      ],
+      "questions": [
+        "What are the API contracts for the third-party integrations (e.g., Salesforce, external financial/ERP systems)?",
+        "What are the authentication models for the third-party integrations?",
+        "What data entities will be exchanged with the third-party integrations?",
+        "What are the rate limits and error handling mechanisms for the third-party integrations?"
+      ]
+    },
+    {
+      "category": "data_architecture",
+      "status": "missing",
+      "missing_fields": [
+        "entities",
+        "relationships",
+        "ownership",
+        "data_sources",
+        "retention"
+      ],
+      "questions": [
+        "What are the key data entities that the system will manage, and how are they related?",
+        "Who owns the different data entities, and what are the data governance policies?",
+        "What are the various data sources that will feed into the system, and how will the data be integrated?",
+        "What are the data retention policies for the different data entities?"
+      ]
+    },
+    {
+      "category": "external_dependencies",
+      "status": "missing",
+      "missing_fields": [
+        "dependency_name",
+        "type",
+        "criticality",
+        "fallback"
+      ],
+      "questions": [
+        "What are the external systems or teams that the USS Cost Estimation Model Solution project is dependent on?",
+        "What is the type of dependency (e.g., API, manual handoff) for each external dependency?",
+        "How critical are the external dependencies, and what are the fallback plans if they are unavailable?"
+      ]
+    },
+    {
+      "category": "non_functional_requirements",
+      "status": "partial",
+      "missing_fields": [
+        "security",
+        "compliance"
+      ],
+      "questions": [
+        "What are the security requirements for the USS Cost Estimation Model Solution, such as access controls, data encryption, and audit logging?",
+        "What are the compliance requirements that the system must adhere to, such as data privacy regulations or industry standards?"
+      ]
+    },
+    {
+      "category": "business_rules",
+      "status": "missing",
+      "missing_fields": [
+        "rule_id",
+        "condition",
+        "action",
+        "exceptions"
+      ],
+      "questions": [
+        "What are the key business rules that the USS Cost Estimation Model Solution must enforce, such as validation logic, workflow rules, and state transitions?",
+        "What are the exceptions or special cases for the business rules?"
+      ]
+    },
+    {
+      "category": "segment_boundaries",
+      "status": "missing",
+      "missing_fields": [
+        "segment_name",
+        "scope",
+        "out_of_scope"
+      ],
+      "questions": [
+        "What are the different modules or segments of the USS Cost Estimation Model Solution, and what is the scope of each segment?",
+        "What functionality is considered out of scope for the current project?"
+      ]
+    }
+  ],
+  "blocking": true,
+  "completeness_score": 0.075
+}
